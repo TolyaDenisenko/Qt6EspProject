@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\test
+CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
+CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
 
 # Utility rule file for appmobileEsp_qmlimportscan.
 
@@ -70,9 +70,9 @@ CMakeFiles/appmobileEsp_qmlimportscan: .qt/qml_imports/appmobileEsp_build.cmake
 .qt/qml_imports/appmobileEsp_build.cmake: C:/Qt/6.11.0/mingw_64/bin/qmlimportscanner.exe
 .qt/qml_imports/appmobileEsp_build.cmake: .qt/rcc/qmake_mobileEsp.qrc
 .qt/qml_imports/appmobileEsp_build.cmake: .qt/rcc/appmobileEsp_raw_qml_0.qrc
-.qt/qml_imports/appmobileEsp_build.cmake: C:/Users/a.denisenko/Documents/test/Main.qml
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appmobileEsp"
-	cd /d C:\Users\a.denisenko\Documents\test && call C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\.qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlimportscanner.exe @C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qml_imports/appmobileEsp_build.rsp
+.qt/qml_imports/appmobileEsp_build.cmake: C:/Users/a.denisenko/Documents/Qt6EspProject/Main.qml
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appmobileEsp"
+	cd /d C:\Users\a.denisenko\Documents\Qt6EspProject && call C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\.qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlimportscanner.exe @C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qml_imports/appmobileEsp_build.rsp
 
 appmobileEsp_qmlimportscan: .qt/qml_imports/appmobileEsp_build.cmake
 appmobileEsp_qmlimportscan: CMakeFiles/appmobileEsp_qmlimportscan
@@ -88,6 +88,6 @@ CMakeFiles/appmobileEsp_qmlimportscan.dir/clean:
 .PHONY : CMakeFiles/appmobileEsp_qmlimportscan.dir/clean
 
 CMakeFiles/appmobileEsp_qmlimportscan.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appmobileEsp_qmlimportscan.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appmobileEsp_qmlimportscan.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/appmobileEsp_qmlimportscan.dir/depend
 

@@ -1,5 +1,5 @@
 CMakeFiles/appmobileEsp.dir/main.cpp.obj: \
- C:\Users\a.denisenko\Documents\test\main.cpp \
+ C:\Users\a.denisenko\Documents\Qt6EspProject\main.cpp \
  C:/Qt/6.11.0/mingw_64/include/QtGui/QGuiApplication \
  C:/Qt/6.11.0/mingw_64/include/QtGui/qguiapplication.h \
  C:/Qt/6.11.0/mingw_64/include/QtGui/qtguiglobal.h \
@@ -772,7 +772,7 @@ CMakeFiles/appmobileEsp.dir/main.cpp.obj: \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qqmlproperty.h \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qqmlpropertymap.h \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qtqmlversion.h \
- C:\Users\a.denisenko\Documents\test\esp32controller.h \
+ C:\Users\a.denisenko\Documents\Qt6EspProject\esp32controller.h \
  C:/Qt/6.11.0/mingw_64/include/QtCore/QObject \
  C:/Qt/6.11.0/mingw_64/include/QtWebSockets/QWebSocket \
  C:/Qt/6.11.0/mingw_64/include/QtWebSockets/qwebsocket.h \

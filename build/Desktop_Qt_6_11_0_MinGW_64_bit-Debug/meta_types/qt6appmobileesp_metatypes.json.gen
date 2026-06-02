@@ -46,7 +46,61 @@
                         "designable": true,
                         "final": false,
                         "index": 2,
-                        "lineNumber": 25,
+                        "lineNumber": 24,
+                        "name": "relay_2",
+                        "notify": "relay_2Changed",
+                        "override": false,
+                        "read": "relay_2",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setRelay_2"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 3,
+                        "lineNumber": 27,
+                        "name": "relay_3",
+                        "notify": "relay_3Changed",
+                        "override": false,
+                        "read": "relay_3",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setRelay_3"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 4,
+                        "lineNumber": 30,
+                        "name": "relay_4",
+                        "notify": "relay_4Changed",
+                        "override": false,
+                        "read": "relay_4",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setRelay_4"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 5,
+                        "lineNumber": 37,
                         "name": "servo1",
                         "notify": "servo1Changed",
                         "override": false,
@@ -63,8 +117,8 @@
                         "constant": false,
                         "designable": true,
                         "final": false,
-                        "index": 3,
-                        "lineNumber": 29,
+                        "index": 6,
+                        "lineNumber": 41,
                         "name": "servo2",
                         "notify": "servo2Changed",
                         "override": false,
@@ -81,8 +135,8 @@
                         "constant": false,
                         "designable": true,
                         "final": false,
-                        "index": 4,
-                        "lineNumber": 33,
+                        "index": 7,
+                        "lineNumber": 45,
                         "name": "gyroX",
                         "notify": "imuDataChanged",
                         "override": false,
@@ -98,8 +152,8 @@
                         "constant": false,
                         "designable": true,
                         "final": false,
-                        "index": 5,
-                        "lineNumber": 36,
+                        "index": 8,
+                        "lineNumber": 48,
                         "name": "gyroY",
                         "notify": "imuDataChanged",
                         "override": false,
@@ -115,8 +169,8 @@
                         "constant": false,
                         "designable": true,
                         "final": false,
-                        "index": 6,
-                        "lineNumber": 39,
+                        "index": 9,
+                        "lineNumber": 51,
                         "name": "gyroZ",
                         "notify": "imuDataChanged",
                         "override": false,
@@ -132,8 +186,8 @@
                         "constant": false,
                         "designable": true,
                         "final": false,
-                        "index": 7,
-                        "lineNumber": 42,
+                        "index": 10,
+                        "lineNumber": 54,
                         "name": "accelX",
                         "notify": "imuDataChanged",
                         "override": false,
@@ -149,8 +203,8 @@
                         "constant": false,
                         "designable": true,
                         "final": false,
-                        "index": 8,
-                        "lineNumber": 45,
+                        "index": 11,
+                        "lineNumber": 57,
                         "name": "accelY",
                         "notify": "imuDataChanged",
                         "override": false,
@@ -166,8 +220,8 @@
                         "constant": false,
                         "designable": true,
                         "final": false,
-                        "index": 9,
-                        "lineNumber": 48,
+                        "index": 12,
+                        "lineNumber": 60,
                         "name": "accelZ",
                         "notify": "imuDataChanged",
                         "override": false,
@@ -183,8 +237,8 @@
                         "constant": false,
                         "designable": true,
                         "final": false,
-                        "index": 10,
-                        "lineNumber": 51,
+                        "index": 13,
+                        "lineNumber": 63,
                         "name": "temperature",
                         "notify": "imuDataChanged",
                         "override": false,
@@ -202,35 +256,56 @@
                     {
                         "access": "public",
                         "index": 0,
-                        "lineNumber": 65,
+                        "lineNumber": 80,
                         "name": "connectedChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 1,
-                        "lineNumber": 66,
+                        "lineNumber": 81,
                         "name": "relayChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 2,
-                        "lineNumber": 67,
-                        "name": "servo1Changed",
+                        "lineNumber": 82,
+                        "name": "relay_2Changed",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 3,
-                        "lineNumber": 68,
-                        "name": "servo2Changed",
+                        "lineNumber": 83,
+                        "name": "relay_3Changed",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 4,
-                        "lineNumber": 69,
+                        "lineNumber": 84,
+                        "name": "relay_4Changed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 5,
+                        "lineNumber": 85,
+                        "name": "servo1Changed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 6,
+                        "lineNumber": 86,
+                        "name": "servo2Changed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 7,
+                        "lineNumber": 87,
                         "name": "imuDataChanged",
                         "returnType": "void"
                     }
@@ -244,9 +319,48 @@
                                 "type": "bool"
                             }
                         ],
-                        "index": 5,
-                        "lineNumber": 57,
+                        "index": 8,
+                        "lineNumber": 69,
                         "name": "setRelay",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "state",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 9,
+                        "lineNumber": 70,
+                        "name": "setRelay_2",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "state",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 10,
+                        "lineNumber": 71,
+                        "name": "setRelay_3",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "state",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 11,
+                        "lineNumber": 72,
+                        "name": "setRelay_4",
                         "returnType": "void"
                     },
                     {
@@ -257,8 +371,8 @@
                                 "type": "int"
                             }
                         ],
-                        "index": 6,
-                        "lineNumber": 58,
+                        "index": 12,
+                        "lineNumber": 73,
                         "name": "setServo1",
                         "returnType": "void"
                     },
@@ -270,15 +384,15 @@
                                 "type": "int"
                             }
                         ],
-                        "index": 7,
-                        "lineNumber": 59,
+                        "index": 13,
+                        "lineNumber": 74,
                         "name": "setServo2",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "index": 8,
-                        "lineNumber": 60,
+                        "index": 14,
+                        "lineNumber": 75,
                         "name": "resetAll",
                         "returnType": "void"
                     },
@@ -290,30 +404,30 @@
                                 "type": "QString"
                             }
                         ],
-                        "index": 9,
-                        "lineNumber": 61,
+                        "index": 15,
+                        "lineNumber": 76,
                         "name": "connectToEsp32",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "index": 10,
+                        "index": 16,
                         "isCloned": true,
-                        "lineNumber": 61,
+                        "lineNumber": 76,
                         "name": "connectToEsp32",
                         "returnType": "void"
                     },
                     {
                         "access": "private",
-                        "index": 11,
-                        "lineNumber": 73,
+                        "index": 17,
+                        "lineNumber": 91,
                         "name": "onConnected",
                         "returnType": "void"
                     },
                     {
                         "access": "private",
-                        "index": 12,
-                        "lineNumber": 74,
+                        "index": 18,
+                        "lineNumber": 92,
                         "name": "onDisconnected",
                         "returnType": "void"
                     },
@@ -325,8 +439,8 @@
                                 "type": "QString"
                             }
                         ],
-                        "index": 13,
-                        "lineNumber": 75,
+                        "index": 19,
+                        "lineNumber": 93,
                         "name": "onTextMessageReceived",
                         "returnType": "void"
                     }

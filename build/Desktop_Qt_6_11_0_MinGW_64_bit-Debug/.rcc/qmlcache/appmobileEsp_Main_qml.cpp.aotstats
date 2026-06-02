@@ -6,35 +6,43 @@
                 {
                     "entries": [
                         {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "theme",
+                            "line": 12,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "accent",
+                            "line": 13,
+                            "message": ""
+                        },
+                        {
                             "codegenResult": 2,
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onCompleted",
-                            "line": 16,
+                            "line": 17,
                             "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 21,
-                            "message": "Could not find property \"fill\"."
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "policy",
                             "line": 22,
-                            "message": "Could not find property \"policy\"."
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 27,
+                            "column": 36,
                             "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 25,
+                            "functionName": "policy",
+                            "line": 23,
                             "message": ""
                         },
                         {
@@ -66,195 +74,243 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "checked",
-                            "line": 46,
-                            "message": "Could not find property \"checked\"."
+                            "line": 56,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "onCheckedChanged",
-                            "line": 47,
-                            "message": "Could not find signal \"checkedChanged\"."
+                            "line": 57,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "checked",
+                            "line": 62,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCheckedChanged",
+                            "line": 63,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "checked",
+                            "line": 68,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCheckedChanged",
+                            "line": 69,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "checked",
+                            "line": 75,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCheckedChanged",
+                            "line": 76,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 66,
-                            "message": "Could not find property \"value\"."
+                            "line": 100,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "onPressedChanged",
-                            "line": 70,
-                            "message": "Could not find signal \"pressedChanged\"."
+                            "line": 104,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 80,
-                            "message": "Could not find property \"text\"."
+                            "line": 114,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 50,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 83,
-                            "message": "Could not find property \"horizontalAlignment\"."
+                            "line": 117,
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 103,
-                            "message": "Could not find property \"value\"."
+                            "line": 137,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "onPressedChanged",
-                            "line": 106,
-                            "message": "Could not find signal \"pressedChanged\"."
+                            "line": 140,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 116,
-                            "message": "Could not find property \"text\"."
+                            "line": 150,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 50,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 119,
-                            "message": "Could not find property \"horizontalAlignment\"."
+                            "line": 153,
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 136,
-                            "message": "Could not find property \"value\"."
+                            "line": 173,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 142,
-                            "message": "Could not find property \"text\"."
+                            "line": 179,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 154,
-                            "message": "Could not find property \"value\"."
+                            "line": 191,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 160,
-                            "message": "Could not find property \"text\"."
+                            "line": 197,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 172,
-                            "message": "Could not find property \"value\"."
+                            "line": 209,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 178,
-                            "message": "Could not find property \"text\"."
+                            "line": 215,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 199,
-                            "message": "Could not find property \"value\"."
+                            "line": 236,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 205,
-                            "message": "Could not find property \"text\"."
+                            "line": 242,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 216,
-                            "message": "Could not find property \"value\"."
+                            "line": 253,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 222,
-                            "message": "Could not find property \"text\"."
+                            "line": 259,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 233,
-                            "message": "Could not find property \"value\"."
+                            "line": 270,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 239,
-                            "message": "Could not find property \"text\"."
+                            "line": 276,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 252,
-                            "message": "Could not find property \"text\"."
+                            "line": 289,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         },
                         {
                             "codegenResult": 2,
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 261,
-                            "message": "Could not find signal \"clicked\"."
+                            "line": 298,
+                            "message": "Cannot retrieve a non-object type by ID: esp32"
                         }
                     ],
-                    "filePath": "C:/Users/a.denisenko/Documents/test/Main.qml"
+                    "filePath": "C:/Users/a.denisenko/Documents/Qt6EspProject/Main.qml"
                 }
             ],
             "moduleId": "mobileEsp(appmobileEsp)"

@@ -21,6 +21,18 @@ public:
     Q_PROPERTY(bool relay READ relay WRITE setRelay NOTIFY relayChanged)
     bool relay() const { return m_relay; }
 
+    Q_PROPERTY(bool relay_2 READ relay_2 WRITE setRelay_2 NOTIFY relay_2Changed)
+    bool relay_2() const { return m_relay_2; }
+
+    Q_PROPERTY(bool relay_3 READ relay_3 WRITE setRelay_3 NOTIFY relay_3Changed)
+    bool relay_3() const { return m_relay_3; }
+
+    Q_PROPERTY(bool relay_4 READ relay_4 WRITE setRelay_4 NOTIFY relay_4Changed)
+    bool relay_4() const { return m_relay_4; }
+
+
+   // Q_PROPERTY(bool name READ name WRITE setName NOTIFY nameChanged FINAL)
+
     // 3. Серво 1
     Q_PROPERTY(int servo1 READ servo1 WRITE setServo1 NOTIFY servo1Changed)
     int servo1() const { return m_servo1; }
@@ -55,6 +67,9 @@ public:
 public slots:
     // Функции, которые мы вызываем из QML
     void setRelay(bool state);
+    void setRelay_2(bool state);
+    void setRelay_3(bool state);
+    void setRelay_4(bool state);
     void setServo1(int angle);
     void setServo2(int angle);
     void resetAll();
@@ -64,6 +79,9 @@ signals:
     // Сигналы об изменении
     void connectedChanged();
     void relayChanged();
+    void relay_2Changed();
+    void relay_3Changed();
+    void relay_4Changed();
     void servo1Changed();
     void servo2Changed();
     void imuDataChanged();
@@ -83,6 +101,9 @@ private:
     // Переменные состояния
     bool m_connected = false;
     bool m_relay = false;
+    bool m_relay_2 = false;
+    bool m_relay_3 = false;
+    bool m_relay_4 = false;
     int m_servo1 = 90;
     int m_servo2 = 90;
 

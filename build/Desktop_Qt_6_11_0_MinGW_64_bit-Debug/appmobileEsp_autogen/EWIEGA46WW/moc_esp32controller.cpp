@@ -42,11 +42,17 @@ template <> constexpr inline auto ESP32Controller::qt_create_metaobjectdata<qt_m
         "connectedChanged",
         "",
         "relayChanged",
+        "relay_2Changed",
+        "relay_3Changed",
+        "relay_4Changed",
         "servo1Changed",
         "servo2Changed",
         "imuDataChanged",
         "setRelay",
         "state",
+        "setRelay_2",
+        "setRelay_3",
+        "setRelay_4",
         "setServo1",
         "angle",
         "setServo2",
@@ -59,6 +65,9 @@ template <> constexpr inline auto ESP32Controller::qt_create_metaobjectdata<qt_m
         "message",
         "connected",
         "relay",
+        "relay_2",
+        "relay_3",
+        "relay_4",
         "servo1",
         "servo2",
         "gyroX",
@@ -75,64 +84,88 @@ template <> constexpr inline auto ESP32Controller::qt_create_metaobjectdata<qt_m
         QtMocHelpers::SignalData<void()>(1, 2, QMC::AccessPublic, QMetaType::Void),
         // Signal 'relayChanged'
         QtMocHelpers::SignalData<void()>(3, 2, QMC::AccessPublic, QMetaType::Void),
-        // Signal 'servo1Changed'
+        // Signal 'relay_2Changed'
         QtMocHelpers::SignalData<void()>(4, 2, QMC::AccessPublic, QMetaType::Void),
-        // Signal 'servo2Changed'
+        // Signal 'relay_3Changed'
         QtMocHelpers::SignalData<void()>(5, 2, QMC::AccessPublic, QMetaType::Void),
-        // Signal 'imuDataChanged'
+        // Signal 'relay_4Changed'
         QtMocHelpers::SignalData<void()>(6, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'servo1Changed'
+        QtMocHelpers::SignalData<void()>(7, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'servo2Changed'
+        QtMocHelpers::SignalData<void()>(8, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'imuDataChanged'
+        QtMocHelpers::SignalData<void()>(9, 2, QMC::AccessPublic, QMetaType::Void),
         // Slot 'setRelay'
-        QtMocHelpers::SlotData<void(bool)>(7, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Bool, 8 },
+        QtMocHelpers::SlotData<void(bool)>(10, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 11 },
+        }}),
+        // Slot 'setRelay_2'
+        QtMocHelpers::SlotData<void(bool)>(12, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 11 },
+        }}),
+        // Slot 'setRelay_3'
+        QtMocHelpers::SlotData<void(bool)>(13, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 11 },
+        }}),
+        // Slot 'setRelay_4'
+        QtMocHelpers::SlotData<void(bool)>(14, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 11 },
         }}),
         // Slot 'setServo1'
-        QtMocHelpers::SlotData<void(int)>(9, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Int, 10 },
+        QtMocHelpers::SlotData<void(int)>(15, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 16 },
         }}),
         // Slot 'setServo2'
-        QtMocHelpers::SlotData<void(int)>(11, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Int, 10 },
+        QtMocHelpers::SlotData<void(int)>(17, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 16 },
         }}),
         // Slot 'resetAll'
-        QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPublic, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(18, 2, QMC::AccessPublic, QMetaType::Void),
         // Slot 'connectToEsp32'
-        QtMocHelpers::SlotData<void(const QString &)>(13, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::QString, 14 },
+        QtMocHelpers::SlotData<void(const QString &)>(19, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 20 },
         }}),
         // Slot 'connectToEsp32'
-        QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPublic | QMC::MethodCloned, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPublic | QMC::MethodCloned, QMetaType::Void),
         // Slot 'onConnected'
-        QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(21, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'onDisconnected'
-        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(22, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'onTextMessageReceived'
-        QtMocHelpers::SlotData<void(const QString &)>(17, 2, QMC::AccessPrivate, QMetaType::Void, {{
-            { QMetaType::QString, 18 },
+        QtMocHelpers::SlotData<void(const QString &)>(23, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::QString, 24 },
         }}),
     };
     QtMocHelpers::UintData qt_properties {
         // property 'connected'
-        QtMocHelpers::PropertyData<bool>(19, QMetaType::Bool, QMC::DefaultPropertyFlags, 0),
+        QtMocHelpers::PropertyData<bool>(25, QMetaType::Bool, QMC::DefaultPropertyFlags, 0),
         // property 'relay'
-        QtMocHelpers::PropertyData<bool>(20, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 1),
+        QtMocHelpers::PropertyData<bool>(26, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 1),
+        // property 'relay_2'
+        QtMocHelpers::PropertyData<bool>(27, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 2),
+        // property 'relay_3'
+        QtMocHelpers::PropertyData<bool>(28, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 3),
+        // property 'relay_4'
+        QtMocHelpers::PropertyData<bool>(29, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 4),
         // property 'servo1'
-        QtMocHelpers::PropertyData<int>(21, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 2),
+        QtMocHelpers::PropertyData<int>(30, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 5),
         // property 'servo2'
-        QtMocHelpers::PropertyData<int>(22, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 3),
+        QtMocHelpers::PropertyData<int>(31, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 6),
         // property 'gyroX'
-        QtMocHelpers::PropertyData<float>(23, QMetaType::Float, QMC::DefaultPropertyFlags, 4),
+        QtMocHelpers::PropertyData<float>(32, QMetaType::Float, QMC::DefaultPropertyFlags, 7),
         // property 'gyroY'
-        QtMocHelpers::PropertyData<float>(24, QMetaType::Float, QMC::DefaultPropertyFlags, 4),
+        QtMocHelpers::PropertyData<float>(33, QMetaType::Float, QMC::DefaultPropertyFlags, 7),
         // property 'gyroZ'
-        QtMocHelpers::PropertyData<float>(25, QMetaType::Float, QMC::DefaultPropertyFlags, 4),
+        QtMocHelpers::PropertyData<float>(34, QMetaType::Float, QMC::DefaultPropertyFlags, 7),
         // property 'accelX'
-        QtMocHelpers::PropertyData<float>(26, QMetaType::Float, QMC::DefaultPropertyFlags, 4),
+        QtMocHelpers::PropertyData<float>(35, QMetaType::Float, QMC::DefaultPropertyFlags, 7),
         // property 'accelY'
-        QtMocHelpers::PropertyData<float>(27, QMetaType::Float, QMC::DefaultPropertyFlags, 4),
+        QtMocHelpers::PropertyData<float>(36, QMetaType::Float, QMC::DefaultPropertyFlags, 7),
         // property 'accelZ'
-        QtMocHelpers::PropertyData<float>(28, QMetaType::Float, QMC::DefaultPropertyFlags, 4),
+        QtMocHelpers::PropertyData<float>(37, QMetaType::Float, QMC::DefaultPropertyFlags, 7),
         // property 'temperature'
-        QtMocHelpers::PropertyData<float>(29, QMetaType::Float, QMC::DefaultPropertyFlags, 4),
+        QtMocHelpers::PropertyData<float>(38, QMetaType::Float, QMC::DefaultPropertyFlags, 7),
     };
     QtMocHelpers::UintData qt_enums {
     };
@@ -156,18 +189,24 @@ void ESP32Controller::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
         switch (_id) {
         case 0: _t->connectedChanged(); break;
         case 1: _t->relayChanged(); break;
-        case 2: _t->servo1Changed(); break;
-        case 3: _t->servo2Changed(); break;
-        case 4: _t->imuDataChanged(); break;
-        case 5: _t->setRelay((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
-        case 6: _t->setServo1((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
-        case 7: _t->setServo2((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
-        case 8: _t->resetAll(); break;
-        case 9: _t->connectToEsp32((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
-        case 10: _t->connectToEsp32(); break;
-        case 11: _t->onConnected(); break;
-        case 12: _t->onDisconnected(); break;
-        case 13: _t->onTextMessageReceived((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
+        case 2: _t->relay_2Changed(); break;
+        case 3: _t->relay_3Changed(); break;
+        case 4: _t->relay_4Changed(); break;
+        case 5: _t->servo1Changed(); break;
+        case 6: _t->servo2Changed(); break;
+        case 7: _t->imuDataChanged(); break;
+        case 8: _t->setRelay((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 9: _t->setRelay_2((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 10: _t->setRelay_3((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 11: _t->setRelay_4((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 12: _t->setServo1((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 13: _t->setServo2((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 14: _t->resetAll(); break;
+        case 15: _t->connectToEsp32((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
+        case 16: _t->connectToEsp32(); break;
+        case 17: _t->onConnected(); break;
+        case 18: _t->onDisconnected(); break;
+        case 19: _t->onTextMessageReceived((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
         default: ;
         }
     }
@@ -176,11 +215,17 @@ void ESP32Controller::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
             return;
         if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::relayChanged, 1))
             return;
-        if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::servo1Changed, 2))
+        if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::relay_2Changed, 2))
             return;
-        if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::servo2Changed, 3))
+        if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::relay_3Changed, 3))
             return;
-        if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::imuDataChanged, 4))
+        if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::relay_4Changed, 4))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::servo1Changed, 5))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::servo2Changed, 6))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (ESP32Controller::*)()>(_a, &ESP32Controller::imuDataChanged, 7))
             return;
     }
     if (_c == QMetaObject::ReadProperty) {
@@ -188,15 +233,18 @@ void ESP32Controller::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
         switch (_id) {
         case 0: *reinterpret_cast<bool*>(_v) = _t->isConnected(); break;
         case 1: *reinterpret_cast<bool*>(_v) = _t->relay(); break;
-        case 2: *reinterpret_cast<int*>(_v) = _t->servo1(); break;
-        case 3: *reinterpret_cast<int*>(_v) = _t->servo2(); break;
-        case 4: *reinterpret_cast<float*>(_v) = _t->gyroX(); break;
-        case 5: *reinterpret_cast<float*>(_v) = _t->gyroY(); break;
-        case 6: *reinterpret_cast<float*>(_v) = _t->gyroZ(); break;
-        case 7: *reinterpret_cast<float*>(_v) = _t->accelX(); break;
-        case 8: *reinterpret_cast<float*>(_v) = _t->accelY(); break;
-        case 9: *reinterpret_cast<float*>(_v) = _t->accelZ(); break;
-        case 10: *reinterpret_cast<float*>(_v) = _t->temperature(); break;
+        case 2: *reinterpret_cast<bool*>(_v) = _t->relay_2(); break;
+        case 3: *reinterpret_cast<bool*>(_v) = _t->relay_3(); break;
+        case 4: *reinterpret_cast<bool*>(_v) = _t->relay_4(); break;
+        case 5: *reinterpret_cast<int*>(_v) = _t->servo1(); break;
+        case 6: *reinterpret_cast<int*>(_v) = _t->servo2(); break;
+        case 7: *reinterpret_cast<float*>(_v) = _t->gyroX(); break;
+        case 8: *reinterpret_cast<float*>(_v) = _t->gyroY(); break;
+        case 9: *reinterpret_cast<float*>(_v) = _t->gyroZ(); break;
+        case 10: *reinterpret_cast<float*>(_v) = _t->accelX(); break;
+        case 11: *reinterpret_cast<float*>(_v) = _t->accelY(); break;
+        case 12: *reinterpret_cast<float*>(_v) = _t->accelZ(); break;
+        case 13: *reinterpret_cast<float*>(_v) = _t->temperature(); break;
         default: break;
         }
     }
@@ -204,8 +252,11 @@ void ESP32Controller::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
         void *_v = _a[0];
         switch (_id) {
         case 1: _t->setRelay(*reinterpret_cast<bool*>(_v)); break;
-        case 2: _t->setServo1(*reinterpret_cast<int*>(_v)); break;
-        case 3: _t->setServo2(*reinterpret_cast<int*>(_v)); break;
+        case 2: _t->setRelay_2(*reinterpret_cast<bool*>(_v)); break;
+        case 3: _t->setRelay_3(*reinterpret_cast<bool*>(_v)); break;
+        case 4: _t->setRelay_4(*reinterpret_cast<bool*>(_v)); break;
+        case 5: _t->setServo1(*reinterpret_cast<int*>(_v)); break;
+        case 6: _t->setServo2(*reinterpret_cast<int*>(_v)); break;
         default: break;
         }
     }
@@ -230,20 +281,20 @@ int ESP32Controller::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 14)
+        if (_id < 20)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 14;
+        _id -= 20;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 14)
+        if (_id < 20)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 14;
+        _id -= 20;
     }
     if (_c == QMetaObject::ReadProperty || _c == QMetaObject::WriteProperty
             || _c == QMetaObject::ResetProperty || _c == QMetaObject::BindableProperty
             || _c == QMetaObject::RegisterPropertyMetaType) {
         qt_static_metacall(this, _c, _id, _a);
-        _id -= 11;
+        _id -= 14;
     }
     return _id;
 }
@@ -261,20 +312,38 @@ void ESP32Controller::relayChanged()
 }
 
 // SIGNAL 2
-void ESP32Controller::servo1Changed()
+void ESP32Controller::relay_2Changed()
 {
     QMetaObject::activate(this, &staticMetaObject, 2, nullptr);
 }
 
 // SIGNAL 3
-void ESP32Controller::servo2Changed()
+void ESP32Controller::relay_3Changed()
 {
     QMetaObject::activate(this, &staticMetaObject, 3, nullptr);
 }
 
 // SIGNAL 4
-void ESP32Controller::imuDataChanged()
+void ESP32Controller::relay_4Changed()
 {
     QMetaObject::activate(this, &staticMetaObject, 4, nullptr);
+}
+
+// SIGNAL 5
+void ESP32Controller::servo1Changed()
+{
+    QMetaObject::activate(this, &staticMetaObject, 5, nullptr);
+}
+
+// SIGNAL 6
+void ESP32Controller::servo2Changed()
+{
+    QMetaObject::activate(this, &staticMetaObject, 6, nullptr);
+}
+
+// SIGNAL 7
+void ESP32Controller::imuDataChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 7, nullptr);
 }
 QT_WARNING_POP

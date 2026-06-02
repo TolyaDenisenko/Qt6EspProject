@@ -1,6 +1,6 @@
 <RCC>
   <qresource prefix="/">
-    <file alias="/qt/qml/mobileEsp">C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/mobileEsp</file>
+    <file alias="/qt/qml/mobileEsp">C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/mobileEsp</file>
 
   </qresource>
 </RCC>

@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\test
+CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
+CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
 
 # Utility rule file for appmobileEsp_qmllint.
 
@@ -66,9 +66,9 @@ include CMakeFiles/appmobileEsp_qmllint.dir/compiler_depend.make
 include CMakeFiles/appmobileEsp_qmllint.dir/progress.make
 
 CMakeFiles/appmobileEsp_qmllint: C:/Qt/6.11.0/mingw_64/bin/qmllint.exe
-CMakeFiles/appmobileEsp_qmllint: C:/Users/a.denisenko/Documents/test/Main.qml
+CMakeFiles/appmobileEsp_qmllint: C:/Users/a.denisenko/Documents/Qt6EspProject/Main.qml
 CMakeFiles/appmobileEsp_qmllint: .rcc/qmllint/appmobileEsp.rsp
-	cd /d C:\Users\a.denisenko\Documents\test && call C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\.qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmllint.exe @C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmllint/appmobileEsp.rsp
+	cd /d C:\Users\a.denisenko\Documents\Qt6EspProject && call C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\.qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmllint.exe @C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmllint/appmobileEsp.rsp
 
 appmobileEsp_qmllint: CMakeFiles/appmobileEsp_qmllint
 appmobileEsp_qmllint: CMakeFiles/appmobileEsp_qmllint.dir/build.make
@@ -83,6 +83,6 @@ CMakeFiles/appmobileEsp_qmllint.dir/clean:
 .PHONY : CMakeFiles/appmobileEsp_qmllint.dir/clean
 
 CMakeFiles/appmobileEsp_qmllint.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appmobileEsp_qmllint.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appmobileEsp_qmllint.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/appmobileEsp_qmllint.dir/depend
 

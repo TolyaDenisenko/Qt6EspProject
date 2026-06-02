@@ -61,6 +61,30 @@ void ESP32Controller::setRelay(bool state) {
     }
 }
 
+void ESP32Controller::setRelay_2(bool state){
+    if(m_relay_2 != state){
+        m_relay_2 = state;
+        sendCommand(QString("RELAY2:%1").arg(state ? 1:0));
+        emit relay_2Changed();
+    }
+}
+
+void ESP32Controller::setRelay_3(bool state){
+    if(m_relay_3 != state){
+        m_relay_3 = state;
+        sendCommand(QString("RELAY2:%1").arg(state ? 1:0));
+        emit relay_3Changed();
+    }
+}
+
+void ESP32Controller::setRelay_4(bool state){
+    if(m_relay_4 != state){
+        m_relay_4 = state;
+        sendCommand(QString("RELAY2:%1").arg(state ? 1:0));
+        emit relay_4Changed();
+    }
+}
+
 void ESP32Controller::setServo1(int angle) {
     angle = qBound(0, angle, 180);
     if (m_servo1 != angle) {

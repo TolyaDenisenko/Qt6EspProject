@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\test
+CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
+CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
 
 # Utility rule file for appmobileEsp_autogen.
 
@@ -69,9 +69,9 @@ CMakeFiles/appmobileEsp_autogen: appmobileEsp_autogen/timestamp
 
 appmobileEsp_autogen/timestamp: C:/Qt/6.11.0/mingw_64/bin/moc.exe
 appmobileEsp_autogen/timestamp: CMakeFiles/appmobileEsp_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target appmobileEsp"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appmobileEsp_autogen.dir/AutogenInfo.json Debug
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target appmobileEsp"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appmobileEsp_autogen.dir/AutogenInfo.json Debug
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/timestamp
 
 appmobileEsp_autogen: CMakeFiles/appmobileEsp_autogen
 appmobileEsp_autogen: appmobileEsp_autogen/timestamp
@@ -87,6 +87,6 @@ CMakeFiles/appmobileEsp_autogen.dir/clean:
 .PHONY : CMakeFiles/appmobileEsp_autogen.dir/clean
 
 CMakeFiles/appmobileEsp_autogen.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appmobileEsp_autogen.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appmobileEsp_autogen.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/appmobileEsp_autogen.dir/depend
 

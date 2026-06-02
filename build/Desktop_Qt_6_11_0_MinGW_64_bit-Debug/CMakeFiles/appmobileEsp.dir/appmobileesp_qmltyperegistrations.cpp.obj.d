@@ -1,5 +1,5 @@
 CMakeFiles/appmobileEsp.dir/appmobileesp_qmltyperegistrations.cpp.obj: \
- C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\appmobileesp_qmltyperegistrations.cpp \
+ C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\appmobileesp_qmltyperegistrations.cpp \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qqml.h \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qqmlprivate.h \
  C:/Qt/6.11.0/mingw_64/include/QtQml/qjsprimitivevalue.h \

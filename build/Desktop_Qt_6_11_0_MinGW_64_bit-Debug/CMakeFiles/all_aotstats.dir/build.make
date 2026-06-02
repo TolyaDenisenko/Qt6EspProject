@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\test
+CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
+CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
 
 # Utility rule file for all_aotstats.
 
@@ -66,12 +66,12 @@ include CMakeFiles/all_aotstats.dir/compiler_depend.make
 include CMakeFiles/all_aotstats.dir/progress.make
 
 CMakeFiles/all_aotstats: .rcc/qmlcache/all_aotstats.txt
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cat C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.txt
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cat C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.txt
 
 .rcc/qmlcache/all_aotstats.aotstats: .rcc/qmlcache/module_appmobileEsp.aotstats
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/all_aotstats.aotstats, .rcc/qmlcache/all_aotstats.txt"
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlaotstats.exe aggregate C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.aotstatslist C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.aotstats
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlaotstats.exe format C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.aotstats C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/all_aotstats.aotstats, .rcc/qmlcache/all_aotstats.txt"
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlaotstats.exe aggregate C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.aotstatslist C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.aotstats
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmlaotstats.exe format C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.aotstats C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.txt
 
 .rcc/qmlcache/all_aotstats.txt: .rcc/qmlcache/all_aotstats.aotstats
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\all_aotstats.txt
@@ -91,6 +91,6 @@ CMakeFiles/all_aotstats.dir/clean:
 .PHONY : CMakeFiles/all_aotstats.dir/clean
 
 CMakeFiles/all_aotstats.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\all_aotstats.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\all_aotstats.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/all_aotstats.dir/depend
 

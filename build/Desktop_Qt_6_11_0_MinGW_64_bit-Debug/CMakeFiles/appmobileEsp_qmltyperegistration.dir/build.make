@@ -52,10 +52,10 @@ RM = C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\test
+CMAKE_SOURCE_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
+CMAKE_BINARY_DIR = C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug
 
 # Utility rule file for appmobileEsp_qmltyperegistration.
 
@@ -78,34 +78,34 @@ appmobileesp_qmltyperegistrations.cpp: C:/Qt/6.11.0/mingw_64/metatypes/qt6quick_
 appmobileesp_qmltyperegistrations.cpp: C:/Qt/6.11.0/mingw_64/metatypes/qt6gui_metatypes.json
 appmobileesp_qmltyperegistrations.cpp: C:/Qt/6.11.0/mingw_64/metatypes/qt6opengl_metatypes.json
 appmobileesp_qmltyperegistrations.cpp: C:/Qt/6.11.0/mingw_64/metatypes/qt6websockets_metatypes.json
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic QML type registration for target appmobileEsp"
-	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmltyperegistrar.exe --generate-qmltypes=C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/mobileEsp/appmobileEsp.qmltypes --import-name=mobileEsp --major-version=1 --minor-version=0 @C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/qmltypes/appmobileEsp_foreign_types.txt -o C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileesp_qmltyperegistrations.cpp C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appmobileesp_metatypes.json
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qmltypes
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qmltypes/appmobileEsp.qmltypes
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic QML type registration for target appmobileEsp"
+	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.11.0/mingw_64/bin/qmltyperegistrar.exe --generate-qmltypes=C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/mobileEsp/appmobileEsp.qmltypes --import-name=mobileEsp --major-version=1 --minor-version=0 @C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/qmltypes/appmobileEsp_foreign_types.txt -o C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileesp_qmltyperegistrations.cpp C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appmobileesp_metatypes.json
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qmltypes
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/qmltypes/appmobileEsp.qmltypes
 
 mobileEsp/appmobileEsp.qmltypes: appmobileesp_qmltyperegistrations.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate mobileEsp\appmobileEsp.qmltypes
 
 meta_types/qt6appmobileesp_metatypes.json: meta_types/qt6appmobileesp_metatypes.json.gen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating meta_types/qt6appmobileesp_metatypes.json"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating meta_types/qt6appmobileesp_metatypes.json"
 	C:\Qt\Tools\CMake_64\bin\cmake.exe -E true
 
 meta_types/qt6appmobileesp_metatypes.json.gen: C:/Qt/6.11.0/mingw_64/bin/moc.exe
 meta_types/qt6appmobileesp_metatypes.json.gen: meta_types/appmobileEsp_json_file_list.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Running moc --collect-json for target appmobileEsp"
-	C:\Qt\6.11.0\mingw_64\bin\moc.exe -o C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appmobileesp_metatypes.json.gen --collect-json @C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appmobileEsp_json_file_list.txt
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E copy_if_different C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appmobileesp_metatypes.json.gen C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appmobileesp_metatypes.json
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Running moc --collect-json for target appmobileEsp"
+	C:\Qt\6.11.0\mingw_64\bin\moc.exe -o C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appmobileesp_metatypes.json.gen --collect-json @C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appmobileEsp_json_file_list.txt
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E copy_if_different C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appmobileesp_metatypes.json.gen C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/qt6appmobileesp_metatypes.json
 
 meta_types/appmobileEsp_json_file_list.txt: C:/Qt/6.11.0/mingw_64/bin/cmake_automoc_parser.exe
 meta_types/appmobileEsp_json_file_list.txt: appmobileEsp_autogen/timestamp
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Running AUTOMOC file extraction for target appmobileEsp"
-	C:\Qt\6.11.0\mingw_64\bin\cmake_automoc_parser.exe --cmake-autogen-cache-file C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appmobileEsp_autogen.dir/ParseCache.txt --cmake-autogen-info-file C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appmobileEsp_autogen.dir/AutogenInfo.json --output-file-path C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appmobileEsp_json_file_list.txt --timestamp-file-path C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appmobileEsp_json_file_list.txt.timestamp --cmake-autogen-include-dir-path C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/include
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Running AUTOMOC file extraction for target appmobileEsp"
+	C:\Qt\6.11.0\mingw_64\bin\cmake_automoc_parser.exe --cmake-autogen-cache-file C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appmobileEsp_autogen.dir/ParseCache.txt --cmake-autogen-info-file C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appmobileEsp_autogen.dir/AutogenInfo.json --output-file-path C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appmobileEsp_json_file_list.txt --timestamp-file-path C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/meta_types/appmobileEsp_json_file_list.txt.timestamp --cmake-autogen-include-dir-path C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/include
 
 appmobileEsp_autogen/timestamp: C:/Qt/6.11.0/mingw_64/bin/moc.exe
 appmobileEsp_autogen/timestamp: CMakeFiles/appmobileEsp_qmltyperegistration.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Automatic MOC and UIC for target appmobileEsp"
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appmobileEsp_autogen.dir/AutogenInfo.json Debug
-	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Automatic MOC and UIC for target appmobileEsp"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/appmobileEsp_autogen.dir/AutogenInfo.json Debug
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/timestamp
 
 appmobileEsp_qmltyperegistration: CMakeFiles/appmobileEsp_qmltyperegistration
 appmobileEsp_qmltyperegistration: appmobileEsp_autogen/timestamp
@@ -126,6 +126,6 @@ CMakeFiles/appmobileEsp_qmltyperegistration.dir/clean:
 .PHONY : CMakeFiles/appmobileEsp_qmltyperegistration.dir/clean
 
 CMakeFiles/appmobileEsp_qmltyperegistration.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\test\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appmobileEsp_qmltyperegistration.dir\DependInfo.cmake "--color=$(COLOR)"
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug C:\Users\a.denisenko\Documents\Qt6EspProject\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles\appmobileEsp_qmltyperegistration.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/appmobileEsp_qmltyperegistration.dir/depend
 

@@ -1,31 +1,31 @@
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls.Material
 import QtQuick.Layouts
-import ESP32Control 1.0  // <--- Проверьте, что имя совпадает с qmlRegisterType в main.cpp
+import ESP32Control 1.0
 
-Window {
+ApplicationWindow {
     id: window
-    width: 400
+    width: 500
     height: 750
     visible: true
     title: "ESP32 Control (2 Servos + IMU)"
-
+    Material.theme: Material.Dark
+    Material.accent: Material.LightGreen
     // Наш C++ контроллер
     ESP32Controller {
         id: esp32
         Component.onCompleted: esp32.connectToEsp32("192.168.4.1")
     }
 
-    // Прокрутка, чтобы всё влезало
+
     ScrollView {
         anchors.fill: parent
         ScrollBar.vertical.policy: ScrollBar.AsNeeded
-        Rectangle {
-            color: "#d8bfd8"
-            anchors.fill: parent
+
+
         ColumnLayout {
             anchors.fill: parent
-            anchors.margins: 15
+            anchors.margins: 5
             spacing: 15
 
 
@@ -39,13 +39,45 @@ Window {
 
                 // === 2. РЕЛЕ (Опционально) ===
                 GroupBox {
+
                     title: "🔌 Реле"
                     Layout.fillWidth: true
+
+
+                GridLayout{
+
+                    columns: 3
+                    columnSpacing: 5
+                    rowSpacing: 5
+
+                    //row1
                     Switch {
-                        text: "Включить реле"
+                        text: "Реле кухня"
                         checked: esp32.relay
                         onCheckedChanged: esp32.relay = checked
                     }
+
+                    Switch {
+                        text:"Реле комната"
+                        checked: esp32.relay_2
+                        onCheckedChanged: esp32.relay_2 = checked
+                    }
+
+                    Switch {
+                        text:"Реле ванная"
+                        checked: esp32.relay_3
+                        onCheckedChanged: esp32.relay_3 = checked
+                    }
+
+                    //row2
+                    Switch {
+                        text:"Реле гараж"
+                        checked: esp32.relay_4
+                        onCheckedChanged: esp32.relay_4 = checked
+                    }
+
+                }
+
                 }
 
                 // === 3. СЕРВОПРИВОД 1 (Главное!) ===
@@ -53,7 +85,9 @@ Window {
                     title: "🎚️ Servo 1"
                     Layout.fillWidth: true
 
+
                     RowLayout {
+
                         Label {
                             text: "Угол:"
                             width: 50
@@ -124,10 +158,13 @@ Window {
                 // 🔴 НОВЫЕ: Данные гироскопа
                 GroupBox {
                     title: " Гироскоп (deg/s)"
-                    Layout.preferredWidth: 200
+                    Layout.fillWidth: true
+
 
                     ColumnLayout {
+
                         RowLayout {
+
                             Label {
                                 text: "X:"
                                 width: 30
@@ -187,7 +224,7 @@ Window {
                 GroupBox {
                     title: "📐 Акселерометр (g)"
                     // Layout.fillWidth: true
-                    Layout.preferredWidth: 200
+                    Layout.fillWidth: true
 
                     ColumnLayout {
                         RowLayout {
@@ -261,6 +298,6 @@ Window {
                     onClicked: esp32.resetAll()
                 }
             }
-        }
+
     }
 }

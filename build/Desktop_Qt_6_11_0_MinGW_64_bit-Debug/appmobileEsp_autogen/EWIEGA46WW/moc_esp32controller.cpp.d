@@ -1,5 +1,5 @@
-C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/EWIEGA46WW/moc_esp32controller.cpp: C:/Users/a.denisenko/Documents/test/esp32controller.h \
-  C:/Users/a.denisenko/Documents/test/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/moc_predefs.h \
+C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/EWIEGA46WW/moc_esp32controller.cpp: C:/Users/a.denisenko/Documents/Qt6EspProject/esp32controller.h \
+  C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/appmobileEsp_autogen/moc_predefs.h \
   C:/Qt/6.11.0/mingw_64/include/QtCore/QFlags \
   C:/Qt/6.11.0/mingw_64/include/QtCore/QObject \
   C:/Qt/6.11.0/mingw_64/include/QtCore/QSharedDataPointer \
