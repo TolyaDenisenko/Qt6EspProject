@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  ".qt/rcc/qrc_appmobileEsp_raw_qml_0.cpp"
+  ".qt/rcc/qrc_qmake_mobileEsp.cpp"
+  ".rcc/qmlcache/appmobileEsp_Main_qml.cpp"
+  ".rcc/qmlcache/appmobileEsp_Main_qml.cpp.aotstats"
+  ".rcc/qmlcache/appmobileEsp_qmlcache_loader.cpp"
+  "CMakeFiles/appmobileEsp_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/appmobileEsp_autogen.dir/ParseCache.txt"
+  "appmobileEsp_autogen"
+  "CMakeFiles/appmobileEsp.dir/appmobileEsp_autogen/mocs_compilation.cpp.obj"
+  "CMakeFiles/appmobileEsp.dir/appmobileEsp_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/appmobileEsp.dir/appmobileesp_qmltyperegistrations.cpp.obj"
+  "CMakeFiles/appmobileEsp.dir/appmobileesp_qmltyperegistrations.cpp.obj.d"
+  "CMakeFiles/appmobileEsp.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.qt/rcc/qrc_appmobileEsp_raw_qml_0.cpp.obj"
+  "CMakeFiles/appmobileEsp.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.qt/rcc/qrc_appmobileEsp_raw_qml_0.cpp.obj.d"
+  "CMakeFiles/appmobileEsp.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.qt/rcc/qrc_qmake_mobileEsp.cpp.obj"
+  "CMakeFiles/appmobileEsp.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.qt/rcc/qrc_qmake_mobileEsp.cpp.obj.d"
+  "CMakeFiles/appmobileEsp.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.rcc/qmlcache/appmobileEsp_Main_qml.cpp.obj"
+  "CMakeFiles/appmobileEsp.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.rcc/qmlcache/appmobileEsp_Main_qml.cpp.obj.d"
+  "CMakeFiles/appmobileEsp.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.rcc/qmlcache/appmobileEsp_qmlcache_loader.cpp.obj"
+  "CMakeFiles/appmobileEsp.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.rcc/qmlcache/appmobileEsp_qmlcache_loader.cpp.obj.d"
+  "CMakeFiles/appmobileEsp.dir/esp32controller.cpp.obj"
+  "CMakeFiles/appmobileEsp.dir/esp32controller.cpp.obj.d"
+  "CMakeFiles/appmobileEsp.dir/main.cpp.obj"
+  "CMakeFiles/appmobileEsp.dir/main.cpp.obj.d"
+  "appmobileEsp.exe"
+  "appmobileEsp.exe.manifest"
+  "appmobileEsp.pdb"
+  "appmobileEsp_autogen/mocs_compilation.cpp"
+  "appmobileEsp_autogen/timestamp"
+  "appmobileesp_qmltyperegistrations.cpp"
+  "libappmobileEsp.dll.a"
+  "meta_types/appmobileEsp_json_file_list.txt"
+  "meta_types/appmobileEsp_json_file_list.txt.timestamp"
+  "meta_types/qt6appmobileesp_metatypes.json"
+  "meta_types/qt6appmobileesp_metatypes.json.gen"
+  "mobileEsp/appmobileEsp.qmltypes"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/appmobileEsp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

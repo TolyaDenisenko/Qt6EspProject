@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/mobileEsp/">
+    <file alias="Main.qml">C:/Users/a.denisenko/Documents/Qt6EspProject/Main.qml</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,223 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-dc35c856ab4bf9d002fe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "mobileEsp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-9a907f6a2027bff27d2d.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-c0450a7e8b3a8bf13765.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-016864ec0f3bd940328a.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-183870363dd373d07238.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-c3f6399dd81650a7496b.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp-Debug-efb0b3b6277eb49a6c46.json",
+					"name" : "appmobileEsp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp_autogen-Debug-302ee6ab765b551b2aa5.json",
+					"name" : "appmobileEsp_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp_autogen_timestamp_deps-Debug-a283658b557a3e43706d.json",
+					"name" : "appmobileEsp_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp_copy_qml-Debug-5bf7347c465c221e8003.json",
+					"name" : "appmobileEsp_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp_copy_res-Debug-11ef3343918368b852d4.json",
+					"name" : "appmobileEsp_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp_qmlimportscan-Debug-a36f4c2ffbb99434a2c9.json",
+					"name" : "appmobileEsp_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp_qmllint-Debug-264c7a27c08d5d4c30cc.json",
+					"name" : "appmobileEsp_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp_qmllint_json-Debug-a427a57769d995283fff.json",
+					"name" : "appmobileEsp_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp_qmllint_module-Debug-b41e473ba5a79f88d2d9.json",
+					"name" : "appmobileEsp_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appmobileEsp_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appmobileEsp_qmltyperegistration-Debug-e63f94592e5d54bfe4a2.json",
+					"name" : "appmobileEsp_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-91dc2dc0d5d8bdcb792e.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-18db258f1f6ea319ca7e.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-a54247606f57f53d7c93.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appmobileEsp_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appmobileEsp_aotstats_target-Debug-7b6728ff34bf6d9a10b9.json",
+					"name" : "module_appmobileEsp_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug",
+		"source" : "C:/Users/a.denisenko/Documents/Qt6EspProject"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

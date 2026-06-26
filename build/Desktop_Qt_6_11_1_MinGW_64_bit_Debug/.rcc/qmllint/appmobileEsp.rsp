@@ -1,0 +1,14 @@
+--bare
+-I
+C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug
+-I
+C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/mobileEsp
+-I
+C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug
+-I
+C:/Qt/6.11.1/mingw_64/qml
+--resource
+C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.qt/rcc/qmake_mobileEsp.qrc
+--resource
+C:/Users/a.denisenko/Documents/Qt6EspProject/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/.qt/rcc/appmobileEsp_raw_qml_0.qrc
+C:/Users/a.denisenko/Documents/Qt6EspProject/Main.qml

@@ -1,0 +1,6 @@
+module mobileEsp
+typeinfo appmobileEsp.qmltypes
+prefer :/qt/qml/mobileEsp/
+Main 1.0 Main.qml
+depends QtQuick
+
