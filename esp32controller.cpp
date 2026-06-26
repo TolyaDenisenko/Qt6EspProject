@@ -86,7 +86,7 @@ void ESP32Controller::setRelay_4(bool state){
 }
 
 void ESP32Controller::setServo1(int angle) {
-    angle = qBound(0, angle, 180);
+    angle = qBound(0, angle, 1023);
     if (m_servo1 != angle) {
         m_servo1 = angle;
         sendCommand(QString("S1:%1").arg(angle));
@@ -95,7 +95,7 @@ void ESP32Controller::setServo1(int angle) {
 }
 
 void ESP32Controller::setServo2(int angle) {
-    angle = qBound(0, angle, 180);
+    angle = qBound(0, angle, 1023);
     if (m_servo2 != angle) {
         m_servo2 = angle;
         sendCommand(QString("S2:%1").arg(angle));

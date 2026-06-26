@@ -20,6 +20,7 @@ ApplicationWindow {
 
     ScrollView {
         anchors.fill: parent
+        //anchors.centerIn: parent
         ScrollBar.vertical.policy: ScrollBar.AsNeeded
 
 
@@ -46,7 +47,7 @@ ApplicationWindow {
 
                 GridLayout{
 
-                    columns: 3
+                    columns: 2
                     columnSpacing: 5
                     rowSpacing: 5
 
@@ -96,7 +97,7 @@ ApplicationWindow {
                         Slider {
                             id: slider1
                             from: 0
-                            to: 180
+                            to: 1023
                             value: esp32.servo1
 
                             // 🔴 ВАЖНО: Отправляем команду ТОЛЬКО при отпускании
@@ -133,7 +134,7 @@ ApplicationWindow {
                         Slider {
                             id: slider2
                             from: 0
-                            to: 180
+                            to: 1023
                             value: esp32.servo2
 
                             // 🔴 ВАЖНО: Отправляем команду ТОЛЬКО при отпускании
